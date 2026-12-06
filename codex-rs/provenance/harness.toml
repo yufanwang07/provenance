@@ -48,6 +48,7 @@ context_window = 128000
 max_context_window = 128000
 supports_reasoning_summary_parameter = false
 default_reasoning_summary = "none"
+instructions_file = "base.md"
 
 # The tiers, strongest first. The order sets `priority` (1 = first in the picker).
 # `slug` is the model name sent to the router; every other key is a ModelInfo field

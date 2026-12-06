@@ -5,12 +5,12 @@
 <h1>Provenance</h1>
 
 **A coding agent for your desktop and terminal, running on pooled free-tier models.**<br />
-Pick a strength, not a model. Powered by [provenance-core](https://github.com/prominence-chan/provenance-core).
+Pick a strength, not a model. Powered by [provenance-core](https://github.com/yufanwang07/provenance-core).
 
 <br />
 
-<a href="https://github.com/prominence-chan/provenance/releases"><img src="https://img.shields.io/badge/download-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-ff6a3d?style=for-the-badge&labelColor=1f1f1f&logo=github&logoColor=white" alt="Download Provenance" /></a>
-<a href="https://github.com/prominence-chan/provenance-core"><img src="https://img.shields.io/badge/router-provenance--core-412991?style=for-the-badge&labelColor=1f1f1f" alt="provenance-core" /></a>
+<a href="https://github.com/yufanwang07/provenance/releases"><img src="https://img.shields.io/badge/download-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-ff6a3d?style=for-the-badge&labelColor=1f1f1f&logo=github&logoColor=white" alt="Download Provenance" /></a>
+<a href="https://github.com/yufanwang07/provenance-core"><img src="https://img.shields.io/badge/router-provenance--core-412991?style=for-the-badge&labelColor=1f1f1f" alt="provenance-core" /></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-3a3a3a?style=for-the-badge&labelColor=1f1f1f" alt="Apache-2.0 License" /></a>
 
 <br /><br />
@@ -21,7 +21,7 @@ Pick a strength, not a model. Powered by [provenance-core](https://github.com/pr
 
 ## Why
 
-Provenance is a local coding agent — a desktop app paired with a `provenance` CLI — backed by [provenance-core](https://github.com/prominence-chan/provenance-core). Instead of locking you into one paid subscription, it pools free-tier APIs and chat accounts you sign into behind one local endpoint and sorts them into four tiers:
+Provenance is a local coding agent — a desktop app paired with a `provenance` CLI — backed by [provenance-core](https://github.com/yufanwang07/provenance-core). Instead of locking you into one paid subscription, it pools free-tier APIs and chat accounts you sign into behind one local endpoint and sorts them into four tiers:
 
 | Tier | Strength | Good for |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Threads stay on one model inside your chosen tier and fail over automatically wh
 
 ## Install
 
-1. Grab the latest installer for **macOS**, **Windows**, or **Linux** from [Releases](https://github.com/prominence-chan/provenance/releases).
+1. Grab the latest installer for **macOS**, **Windows**, or **Linux** from [Releases](https://github.com/yufanwang07/provenance/releases).
 2. On macOS, the app is ad-hoc signed rather than notarized, so the first launch needs a right-click → **Open** (or clear quarantine once — see [SETUP.md](SETUP.md)).
 3. Open **Models & accounts** to sign into a chat site or add free-tier API keys, then start a thread.
 

@@ -625,7 +625,7 @@ function buildMenu(): void {
           label: "Provenance on GitHub",
           click: () =>
             void shell.openExternal(
-              "https://github.com/prominence-chan/provenance/tree/provenance",
+              "https://github.com/yufanwang07/provenance/tree/provenance",
             ),
         },
         { label: "Check for Updates…", click: checkUpdatesFromMenu },
